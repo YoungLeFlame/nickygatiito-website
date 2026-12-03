@@ -34,6 +34,8 @@
 18. Kept the full private development/deployment log separately. Public documentation excludes local machine paths, private repository details, and credentials.
 19. Created the public repository [YoungLeFlame/nickygatiito-website](https://github.com/YoungLeFlame/nickygatiito-website) after the owner completed GitHub browser sign-in.
 20. Prepared all 17 source and documentation files for a single source-upload commit, with Git blob hashes for verifying exact file contents.
+21. Published [source commit 970c95c](https://github.com/YoungLeFlame/nickygatiito-website/commit/970c95cdfa122128b6a7662ff1a53f508cbdd55c) to `main`. Every uploaded blob matched its local Git hash, and the resulting commit contained all 17 expected files.
+22. Confirmed the repository is public and the full README is available on `main`. Source publication is complete; subsequent edits can continue in this repository.
 
 ## Resume and maintenance
 
